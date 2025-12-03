@@ -1,0 +1,7 @@
+{
+  "name": "Crónicas del Diamante",
+  "description": "Una experiencia inmersiva sobre béisbol, enfocada en Randy Arozarena, los Yankees de Nueva York y los estadios de la MLB.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
